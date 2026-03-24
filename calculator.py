@@ -39,7 +39,6 @@ def calculator():
         except ValueError:
             print("⚠️ Please enter valid numbers.")
 
-
 # Run the program
 if __name__ == "__main__":
     calculator()
